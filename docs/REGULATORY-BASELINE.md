@@ -1,0 +1,3 @@
+# Regulatory baseline — research pending
+
+Design for maritime LRC and amateur operating profiles, initially Denmark and international maritime use. An operator certificate does not by itself establish station or equipment authorization. Verify applicable Danish and international requirements, approved equipment, station license, MMSI, frequencies, emissions and operating procedures before live transmission. Keep identities separate. VHF maritime TX remains on external equipment. Experimental software is not certified GMDSS equipment. Consult current ITU recommendations and competent authorities; record exact sources and dates. No legal compliance claim is made.
