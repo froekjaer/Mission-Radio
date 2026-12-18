@@ -1,0 +1,3 @@
+# Threat model — initial
+
+Assets: radio control, TX authorization, station identity, location, message integrity, availability and update integrity. Trust boundaries: browser/API, local services, USB devices, RF input, upstream repositories and optional network integrations. Treat received RF and external data as untrusted. Threats include forged messages, malformed frames, unauthorized PTT, stale GPS, malicious updates, credential leakage and denial of service. Require authenticated control, least privilege, bounded parsers, rate limits, audit records, local secret storage and fail-closed TX. Validate through fuzzing, negative tests and independent review. This is a preliminary model, not a completed security assessment.

@@ -1,0 +1,3 @@
+# Verification strategy
+
+Use unit, protocol-vector, integration, replay, fuzz, fault-injection and hardware-in-loop tests. Store synthetic or properly licensed, sanitized IQ/audio fixtures with provenance and expected outputs. Use independent reference vectors rather than relying only on encoder/decoder round trips. Test USB reconnect, contention, stale GPS, incorrect identity, PTT failure, restart and resource exhaustion. Pi 4 endurance target: 72 hours concurrent AIS/DSC RX, subject to review. TX tests initially use software simulation and isolated bench equipment; no live RF without explicit owner approval and regulatory/equipment verification. Report exact revision, environment, commands, results and limitations. CI is planned, not yet implemented.
